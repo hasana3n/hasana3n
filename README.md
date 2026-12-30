@@ -65,3 +65,50 @@ Open to opportunities.
 - **CCNA**, valid through May 2028
 
 **Languages:** Arabic (native), English
+
+## 🎮 Play tic-tac-toe against my bot
+
+<!-- TTT:START -->
+You are ❌, the bot is ⭕. Click a square, then press Create on the page that opens.
+
+|   |   |   |
+|:-:|:-:|:-:|
+| [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C0&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C1&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C2&body=Just+press+Create.) |
+| [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C3&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C4&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C5&body=Just+press+Create.) |
+| [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C6&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C7&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C8&body=Just+press+Create.) |
+
+**Visitors:** 0 · **Bot:** 0 · **Draws:** 0
+<!-- TTT:END -->
+
+## 🧠 Quick network quiz
+
+**1. A host is 192.168.10.77/27. What is its network address?**
+
+<details><summary>Show the answer</summary>
+
+`192.168.10.64` (30 usable hosts, broadcast `.95`)
+
+</details>
+
+**2. Which standard tags VLANs on a trunk link?**
+
+<details><summary>Show the answer</summary>
+
+`IEEE 802.1Q`
+
+</details>
+
+**3. Why was the network engineer so calm?**
+
+<details><summary>Show the answer</summary>
+
+There's no place like `127.0.0.1`. 🏠
+
+</details>
+
+## 🐍 Watch a snake eat my contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasana3n/hasana3n/output/snake-dark.svg">
+  <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/hasana3n/hasana3n/output/snake.svg">
+</picture>

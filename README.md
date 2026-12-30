@@ -69,13 +69,13 @@ Open to opportunities.
 ## 🎮 Play tic-tac-toe against my bot
 
 <!-- TTT:START -->
-You are ❌, the bot is ⭕. Click a square, then press Create on the page that opens.
+Your turn. Click an empty square.
 
 |   |   |   |
 |:-:|:-:|:-:|
 | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C0&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C1&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C2&body=Just+press+Create.) |
-| [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C3&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C4&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C5&body=Just+press+Create.) |
-| [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C6&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C7&body=Just+press+Create.) | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C8&body=Just+press+Create.) |
+| [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C3&body=Just+press+Create.) | ❌ | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C5&body=Just+press+Create.) |
+| [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C6&body=Just+press+Create.) | ⭕ | [⬜](https://github.com/hasana3n/hasana3n/issues/new?title=ttt%7Cmove%7C8&body=Just+press+Create.) |
 
 **Visitors:** 0 · **Bot:** 0 · **Draws:** 0
 <!-- TTT:END -->

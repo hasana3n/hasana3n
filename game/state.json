@@ -1,1 +1,1 @@
-{"board":["","","","","","","","",""],"wins":0,"losses":0,"draws":0,"last":"You are ❌, the bot is ⭕. Click a square, then press Create on the page that opens."}
+{"board": ["", "", "", "", "X", "", "", "O", ""], "wins": 0, "losses": 0, "draws": 0, "last": "Your turn. Click an empty square."}
